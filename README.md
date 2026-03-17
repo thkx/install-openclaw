@@ -4,13 +4,15 @@
 
 通过该脚本可以自动安装 `openclaw`
 
+### # macOS / Linux
+
 ```sh
-# (macOS / Linux)
 bash install-openclaw.sh
 ```
 
+
+### # Windows
 ```sh
-# (Windows)
 powershell -ExecutionPolicy Bypass -File install-openclaw.ps1
 ```
 
